@@ -1,4 +1,6 @@
-# Multimodal Knowledge Graphs: Aligning Multimodal Patient Evidence with Biomedical Knowledge Graphs for Clinical LLMs
+## NEWS 12/17/26: 🎉 The MM-KG paper has been accepted to [ICLR 2027](https://iclr.cc/Conferences/2027) 🎉!
+
+# Multimodal Knowledge Graphs (MM-KG): Aligning Multimodal Patient Evidence with Biomedical Knowledge Graphs for Clinical LLMs
 
 #### By [Jiawen Du](https://scholar.google.com/citations?user=4-A82CkAAAAJ&hl=en), [Arshan Ali Khan\*](https://github.com/arshan-ak), [Chenhao Zhang\*](https://github.com/Chance-hao), [Zachary Plotkin](https://www.linkedin.com/in/zacharyaplotkin/), [Li Shen](https://www.med.upenn.edu/shenlab/), [Qi Long](https://www.med.upenn.edu/long-lab/), [Yun Li](https://yunliweb.its.unc.edu/), [Can Chen](https://sdis.unc.edu/person/can-chen/), [Tianlong Chen](https://tianlong-chen.github.io/) and [Nicholas Konz](https://nickk124.github.io/).
 
@@ -43,11 +45,11 @@ Please follow the steps outlined below to do these.
 Please cite our paper if you use our code or reference our work:
 
 ```bib
-@article{du2026aligning,
+@inproceedings{du2027aligning,
   title={Aligning Multimodal Patient Evidence with Biomedical Knowledge Graphs for Clinical LLMs},
   author={Du, Jiawen and Khan, Arshan Ali and Zhang, Chenhao and Plotkin, Zachary and Shen, Li and Long, Qi and Li, Yun and Chen, Can and Chen, Tianlong and Konz, Nicholas},
-  journal={arXiv preprint arXiv:2610.06685},
-  year={2026}
+  booktitle={The Fifteenth International Conference on Learning Representations (ICLR)},
+  year={2027}
 }
 ```
 
